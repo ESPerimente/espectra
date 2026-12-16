@@ -28,3 +28,7 @@ Copyright (c) 2026 ESPerimente. Alle Rechte vorbehalten.
 6. Fremde Marken
    WLED, Fire TV, Android und andere genannte Namen gehören ihren jeweiligen Inhabern.
    ESPectra ist ein unabhängiges Projekt und steht mit ihnen in keiner Verbindung.
+
+7. Drittanbieter-Software
+   ESPectra enthält die „QR Code generator library“ von Project Nayuki (MIT-Lizenz). Für diese
+   gilt ihre eigene Lizenz, siehe THIRD-PARTY-NOTICES.md. Die Einschränkungen oben betreffen sie nicht.

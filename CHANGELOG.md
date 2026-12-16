@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.0.0
+- Live-Raumansicht der TV-Wand mit Live-Farben (ersetzt Raumplan und TV-Kachel).
+- Streifen-Liste mit eigenem Schalter, Test und Bearbeiten je Streifen.
+- Einrichtungsassistent mit WLED-Suche und Lichttest für LED 1 und Laufrichtung.
+- Neue Vorschau im Streifen-Editor (Nahansicht TV, LED 1, Richtung, Lauflicht).
+- Lichtquellen: Bild, feste Farbe, Effekte, WLED-eigene Effekte je Streifen.
+- Musikmodus (Geräteton), Zeitplan (TV, Nacht, Abenddimmung, Autostart).
+- Feinjustierung: Weißabgleich, Gamma, Verzögerung, Helligkeit je Wand.
+- Handy-Fernbedienung / Home-Assistant-Schnittstelle (optional), Sichern & Übertragen per QR.
+- Glas-Hintergrund, animierter Start, Akzentfarben; Update-Hinweis mit QR-Code.
+- Fix: WLED-Lampen bleiben nach dem Ausschalten aus.
+
 ## 1.4.0
 - Neue Startseite: große Ambilight-Kachel mit Helligkeitsregler, Kacheln je Streifen mit Live-Farbverlauf, Schalter und Menü (Test, Entfernen).
 - Weichere Formen in der ganzen App.
