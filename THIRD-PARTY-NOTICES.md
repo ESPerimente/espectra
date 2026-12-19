@@ -21,3 +21,11 @@ subject to the following conditions:
   liability, whether in an action of contract, tort or otherwise, arising from,
   out of or in connection with the Software or the use or other dealings in the
   Software.
+
+## Inter (Schrift)
+Copyright (c) 2016 The Inter Project Authors. https://github.com/rsms/inter
+Lizenz: SIL Open Font License 1.1 (siehe app/assets/fonts/Inter-OFL.txt). In der App als Teilmenge (Latein) eingebettet.
+
+## JetBrains Mono (Schrift)
+Copyright 2020 The JetBrains Mono Project Authors. https://github.com/JetBrains/JetBrainsMono
+Lizenz: SIL Open Font License 1.1 (siehe app/assets/fonts/JetBrainsMono-OFL.txt). In der App als Teilmenge (Latein) eingebettet.

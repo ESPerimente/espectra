@@ -23,13 +23,19 @@
 
 - **Live-Ambilight:** ESPectra nimmt das laufende Bild auf und färbt jede LED passend zum Bildrand ein.
 - **Beliebig viele Streifen:** Rahmen hinter dem TV, Lightbars links und rechts, Regal über dem TV, Lowboard, hinter dem Sofa oder an der Decke. Jede Position nimmt ihre Farbe aus dem passenden Bildbereich.
-- **Live-Raumansicht:** deine TV-Wand vom Sofa aus gesehen, jeder Streifen an seinem Platz und in seinen Live-Farben.
+- **Live-Raumansicht:** deine TV-Wand vom Sofa aus gesehen, mit Wandlicht und Livebild. Jeder Streifen sitzt an seinem Platz und leuchtet in seinen Live-Farben.
+- **Lichtsaum und Licht-Sweep:** Ein Saum am Bildschirmrand zeigt die echten LED-Farben. Beim Ein- und Ausschalten läuft ein Lichtkomet einmal um den TV, in der App und auf den Streifen.
+- **Untertitel- und Logo-Filter:** Weiße Untertitel und Senderlogos färben die LEDs nicht mehr.
+- **Adaptive Glättung:** Bei Szenenwechseln reagieren die LEDs sofort, bei ruhigen Bildern weich.
+- **Ruhemodus:** Bei schwarzem oder stehendem Bild leuchten die Streifen in einem sanften Farbspiel weiter.
 - **Jeder Streifen einzeln:** an/aus, Testmuster und Bearbeiten direkt in der Liste.
 - **Einrichtungsassistent:** findet WLED im Netzwerk und ermittelt LED 1 und die Laufrichtung per Lichttest.
 - **Mehr als Ambilight:** feste Farbe, Effekte (Kamin, Regenbogen, Polarlicht …), die eigenen WLED-Effekte und ein Musikmodus.
-- **Zeitplan:** mit dem TV an und aus, nachts aus, abends gedimmt.
-- **Feinschliff:** schwarze Balken (Kinoformat), Glättung, Sättigung, Weißabgleich, Gamma, Verzögerungsausgleich, Helligkeit je Wand.
-- **Handy-Fernbedienung & Home Assistant** (optional) und **Sichern per QR-Code**.
+- **Zeitplan:** mit dem TV an und aus, nachts aus, abends gedimmt, abends wärmeres Licht.
+- **Kalibrierung mit Testbild:** Der TV und die Streifen zeigen dieselbe Farbe, den Weißabgleich stellst du nach Auge ein.
+- **Feinschliff:** schwarze Balken (Kinoformat), Glättung, Sättigung, Gamma, Verzögerungsausgleich, Helligkeit je Wand und einstellbare Erfassungsqualität für sehr viele LEDs.
+- **Verbindungs-Check:** zeigt je Streifen Antwortzeit, Verluste, WLAN-Signal und die echte Bildrate.
+- **Handy-Fernbedienung & Home Assistant** (optional), mit **Lichtsignalen** für Türklingel und Co. (`/api/signal`), und **Sichern per QR-Code**.
 - **Für die Fernbedienung gebaut**, läuft auch auf dem Fire TV Stick der 2. Generation.
 
 ## Installation
@@ -45,12 +51,14 @@ Die APK aus den [Releases](../../releases/latest) herunterladen und öffnen.
 
 1. In WLED unter *Config → Sync Interfaces* „Receive UDP realtime“ aktivieren (Port 21324, Standard).
 2. ESPectra startet beim ersten Mal den **Einrichtungsassistenten**: WLED suchen, Position wählen, LED-Anzahl prüfen, dann LED 1 und die Laufrichtung per Lichttest bestimmen.
-3. Weitere Streifen über **+ Streifen hinzufügen**. In der Liste hat jeder Streifen seinen eigenen Schalter, **Test** und **✎ Bearbeiten**.
+3. Weitere Streifen über **+ Streifen hinzufügen**. In der Liste hat jeder Streifen seinen eigenen Schalter, **Test** und **Bearbeiten** (Stift).
 4. Die Ambilight-Kachel einschalten und die Frage zur Bildschirmaufnahme mit „Jetzt starten“ bestätigen.
 
 ## Gut zu wissen
 
 - **Kopiergeschützte Videos** (Netflix, Prime Video, Disney+ …) gibt Android bei der Bildschirmaufnahme schwarz aus. Das gilt für jede App dieser Art. YouTube, Kodi, Live-TV, Spiele und Menüs funktionieren.
+- Mit dem **Ruhemodus** leuchten die Streifen bei geschützten Videos trotzdem sanft weiter.
+- **4K** funktioniert. ESPectra braucht nur die Randfarben, deshalb kostet 4K keine Leistung. Die mögliche Bildrate hängt vom Gerät ab und wird in den Einstellungen gemessen angezeigt.
 - Die Bildschirmaufnahme muss nach jedem Neustart des Geräts einmal bestätigt werden. Das gibt Android so vor.
 - Nach dem Ausschalten bleiben die WLED-Lampen aus.
 - Neue Versionen meldet ESPectra selbst, mit QR-Code zur Release-Seite. Installiert wird immer von dir.
