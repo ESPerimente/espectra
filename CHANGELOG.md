@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1.0
+- Neues Design: eigene Schriften (Inter, JetBrains Mono), eigene Vektor-Icons statt Emoji, Neon-Fokus statt weißer Rahmen, ruhigere Flächen.
+- Lichtsaum am Bildschirmrand in den echten LED-Farben; Licht läuft beim Ein- und Ausschalten einmal um den TV (App und Streifen).
+- Raumansicht mit Wandlicht, Bodenreflexion, Vignette und Livebild auf dem TV.
+- Einstellungen mit Seitenleiste im Fire-TV-Stil.
+- Untertitel- und Senderlogo-Filter.
+- Adaptive Glättung: Schnitte sofort, ruhige Bilder weich.
+- Kalibrierung mit Testbild (TV und Streifen zeigen dieselbe Farbe).
+- Warm am Abend: Farbtemperatur sinkt automatisch nach Uhrzeit.
+- Lichtsignale für Home Assistant und Handy (/api/signal), auch wenn ESPectra aus ist.
+- Verbindungs-Check je Streifen (Antwortzeit, Verluste, WLAN, WLED-Version, LED-Anzahl) und Live-Bildraten.
+- Ruhemodus: bei schwarzem oder stehendem Bild sanftes Farbspiel statt dunkler LEDs.
+- Einstellbare Erfassungsqualität (Normal/Hoch/Sehr hoch) und gemessene Höchst-Bildrate des Geräts.
+
 ## 2.0.0
 - Live-Raumansicht der TV-Wand mit Live-Farben (ersetzt Raumplan und TV-Kachel).
 - Streifen-Liste mit eigenem Schalter, Test und Bearbeiten je Streifen.
